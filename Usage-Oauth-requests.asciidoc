@@ -1,0 +1,53 @@
+Once you have the script initialized and you want to make a secure call for example a list of a users characters this is how the call would be made
+
+[source,php]
+----
+if (!isset($_GET['code']))
+{
+
+	$auth_url = $client->getAuthenticationUrl($client->baseurl[$client->region]['AUTHORIZATION_ENDPOINT'], $client->redirect_uri);
+	header('Location: ' . $auth_url);
+	die('Redirect');
+}
+else
+{
+	$params = array('code' => $_GET['code'], 'auth_flow' => 'auth_code', 'redirect_uri' => $client->redirect_uri);
+	$response = $client->getAccessToken($client->baseurl[$client->region]['TOKEN_ENDPOINT'], 'authorization_code', $params);
+	$client->setAccessToken($response['result']['access_token']);
+	$response = $client->fetch('wowprofile');
+	echo '<pre>';
+	print_r($response);
+	echo '</pre>';
+}
+----
+
+So lets break this down.
+
+This detects if the user has confirmed the use of the app or not
+[source,php]
+----
+if (!isset($_GET['code']))
+----
+if the secure request has not been processed we make the auth url and redirect the user there
+[source,php]
+----
+$auth_url = $client->getAuthenticationUrl($client->baseurl[$client->region]['AUTHORIZATION_ENDPOINT'], $client->redirect_uri);
+header('Location: ' . $auth_url);
+die('Redirect');
+----
+
+Next if the "code" has been returned to us we need to set the parameters and get the auth token and set it in the script
+[source,php]
+----
+$params = array('code' => $_GET['code'], 'auth_flow' => 'auth_code', 'redirect_uri' => $client->redirect_uri);
+$response = $client->getAccessToken($client->baseurl[$client->region]['TOKEN_ENDPOINT'], 'authorization_code', $params);
+$client->setAccessToken($response['result']['access_token']);
+----
+
+Next we can now make our secure call to the api requesting account data
+[source,php]
+----
+$response = $client->fetch('wowprofile');
+----
+
+This will send back a list of all the characters on the users account
