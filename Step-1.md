@@ -1,6 +1,6 @@
 On the page where you want to use the api you have to start by including the required pages
 
-`require('Client.php');
+    `require('Client.php');
 require('GrantType/IGrantType.php');
 require('GrantType/AuthorizationCode.php');`
 
