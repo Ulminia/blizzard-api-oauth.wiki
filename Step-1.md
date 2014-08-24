@@ -1,16 +1,16 @@
 On the page where you want to use the api you have to start by including the required pages
 
-    `require('Client.php');
-require('GrantType/IGrantType.php');
-require('GrantType/AuthorizationCode.php');`
+    require('Client.php');
+    require('GrantType/IGrantType.php');
+    require('GrantType/AuthorizationCode.php');
 
 after that you need to set the required parameters of the script to function
 
-`$client_id		= '';
-$client_secret		= '';
-$region			= '';
-$locale			= '';
-$redirect_uri		= '';`
+    $client_id		= '';
+    $client_secret		= '';
+    $region			= '';
+    $locale			= '';
+    $redirect_uri		= '';
 
 * $client_id = your Key code
 * $client_secret = your secret code
@@ -20,6 +20,6 @@ $redirect_uri		= '';`
 
 Once this is finished you INIT the script with 
 
-`$client = new OAuth2\Client($client_id, $client_secret, $region, $locale, $redirect_uri);`
+    $client = new OAuth2\Client($client_id, $client_secret, $region, $locale, $redirect_uri);
 
 $client may be any variable you want
