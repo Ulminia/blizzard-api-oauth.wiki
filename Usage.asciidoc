@@ -14,12 +14,14 @@ $parameters is an array used to set info for the calls in an array such as
 array('name'=>'ulminia','server'=>'zangarmarsh','fields'=>'items,stats','source'=>'wow')
 ----
 vars for this array are
+
 * name - mostly used for character or guild name
 * server - the name or slug of the server
 * fields - used for characters to list what character items to call
 * size - primarily used for pvp ladders
 * id - item, spell or ability id
-* source - this is rewured and is one of wow, d3 , sc, and account
+* source - this is required and is one of wow, d3 , sc, and account
+
 Refer to the list below for the use and what each value is
 [source,php]
 ----
