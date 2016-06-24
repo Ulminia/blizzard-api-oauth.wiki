@@ -20,7 +20,7 @@ vars for this array are
 * fields - used for characters to list what character items to call
 * size - primarily used for pvp ladders
 * id - item, spell or ability id
-* source - this is required and is one of wow, d3 , sc, and account
+* source - this is *required* and is one of wow, d3 , sc, and account
 
 Refer to the list below for the use and what each value is
 [source,php]
