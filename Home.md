@@ -5,5 +5,5 @@ to use this api you must register at https://dev.battle.net/member/register and 
 * Key = client_id
 * Secret = client_secret
 
-you also must use https for the redirect for the use of blizzard account data calls
+You also must use https for the redirect for the use of blizzard account data calls
 
