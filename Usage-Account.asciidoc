@@ -1,0 +1,17 @@
+Usage for Account primaraly for battle.net oauth login (account source)
+
+[source,php]
+----
+/*
+account api
+*/
+
+user				/account/user
+
+/*
+profile api
+*/
+
+sc2_oauth_profile	/sc2/profile/user
+wow_oauth_profile	/wow/user/characters
+----
