@@ -1,6 +1,6 @@
 Warcraft (wow source) type and url list
 
-= Type								EndPoint
+= Type and EndPoint
 [source,php]
 ----
 achievement			wow/achievement/$fields['id']
