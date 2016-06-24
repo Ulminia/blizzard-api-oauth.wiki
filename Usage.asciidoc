@@ -11,9 +11,9 @@ the values for $type are listed below
 $parameters is an array used to set info for the calls in an array such as
 [source,php]
 ----
-array('name'=>'ulminia','server'=>'zangarmarsh','fields'=>'items,stats')
+array('name'=>'ulminia','server'=>'zangarmarsh','fields'=>'items,stats','source'=>'wow')
 ----
-vars for this array are name, server, fields, size, id. refer to the list below for the use and what each value is
+vars for this array are name, server, fields, size, id AND REQUIRED source. Refer to the list below for the use and what each value is
 [source,php]
 ----
 achievement                wow/achievement/$fields['id'];
