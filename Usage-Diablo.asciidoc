@@ -6,25 +6,25 @@ Usage for Diablo ( d3 source )
 profile api
 */
 
-career_profile			/d3/profile/$fields['battletag']/'
-hero_profile			/d3/profile/$fields['battletag']/hero/$fields['id']
+career_profile		/d3/profile/$fields['battletag']/'
+hero_profile		/d3/profile/$fields['battletag']/hero/$fields['id']
 
 /*
 data resources
 */
 
-item_data				/d3/data/item/$fields['data']
-follower data			/d3/data/follower/$fields['follower']
-artisan data			/d3/data/artisan/$fields['artisan']
+item_data		/d3/data/item/$fields['data']
+follower data		/d3/data/follower/$fields['follower']
+artisan data		/d3/data/artisan/$fields['artisan']
 
 /*
 d3 data
 */
 
-season_index			/data/d3/season/
-season					/data/d3/season/$fields['id']
-season_leaderboard		/data/d3/season/$fields['id']/leaderboard/$fields['leaderboard']
-era_index				/data/d3/era/
-era						/data/d3/era/$fields['id']
-era_leaderboard			/data/d3/era/$fields['id']/leaderboard/$fields['leaderboard']
+season_index		/data/d3/season/
+season			/data/d3/season/$fields['id']
+season_leaderboard	/data/d3/season/$fields['id']/leaderboard/$fields['leaderboard']
+era_index		/data/d3/era/
+era			/data/d3/era/$fields['id']
+era_leaderboard		/data/d3/era/$fields['id']/leaderboard/$fields['leaderboard']
 ----
