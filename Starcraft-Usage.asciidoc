@@ -2,6 +2,9 @@ Starcraft ( sc source ) usage and end points
 
 [source,php]
 ----
+/*
+profile api
+*/
 profile		/sc2/profile/$fields['id']/$fields['region']/$fields['name']/
 ladders		/sc2/profile/$fields['id']/$fields['region']/$fields['name']/ladders
 match_history	/sc2/profile/$fields['id']/$fields['region']/$fields['name']/matches
