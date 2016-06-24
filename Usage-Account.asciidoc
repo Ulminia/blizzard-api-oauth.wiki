@@ -6,7 +6,7 @@ Usage for Account primaraly for battle.net oauth login (account source)
 account api
 */
 
-user				/account/user
+user			/account/user
 
 /*
 profile api
