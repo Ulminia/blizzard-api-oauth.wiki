@@ -6,7 +6,7 @@ Usage for Diablo ( d3 source )
 profile api
 */
 
-career_profile		/d3/profile/$fields['battletag']/'
+career_profile		/d3/profile/$fields['battletag']/
 hero_profile		/d3/profile/$fields['battletag']/hero/$fields['id']
 
 /*
