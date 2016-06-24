@@ -1,8 +1,8 @@
 Warcraft (wow source) type and url list
 
+=Type				=EndPoint
 [source,php]
 ----
-=Type				=EndPoint
 achievement			wow/achievement/$fields['id']
 auction				wow/auction/data/$fields['server']
 abilities			wow/battlepet/ability/$fields['id']
