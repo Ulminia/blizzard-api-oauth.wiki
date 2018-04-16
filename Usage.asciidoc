@@ -6,7 +6,7 @@ To make basic calls for unauthenticated items can be done as so
 ----
 $r = $client->fetch($type,$parameters);
 ----
-the values for $type are listed below
+the values for $type are listed on there own source pages to the right
 
 $parameters is an array used to set info for the calls in an array such as
 [source,php]
