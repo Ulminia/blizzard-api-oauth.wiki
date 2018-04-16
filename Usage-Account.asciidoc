@@ -5,13 +5,16 @@ Usage for Account primaraly for battle.net oauth login (account source)
 /*
 account api
 */
+Type			Endpoint
+'account'		'account/user';
 
-account			/account/user
+'accountid'		'account/user/id';
+
+'battletag'		'account/user/battletag';
 
 /*
 profile api
 */
-
-sc2_oauth_profile	/sc2/profile/user
-wow_oauth_profile	/wow/user/characters
+'sc2_oauth_profile'	'/sc2/profile/user';
+'wow_oauth_profile'	'/wow/user/characters';
 ----
