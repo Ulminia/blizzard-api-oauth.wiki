@@ -33,13 +33,13 @@ after the user is redirected you need a code like to to get user info somewhere
 ----
 if ($_GET['state'] == 'login2')
 {
-set your peramiters for the token
+//set your peramiters for the token
     $params = array('code' => $_GET['code'], 'auth_flow' => 'auth_code', 'redirect_uri' => $api->redirect_uri, 'state' => 'login2');
-call the token
+//call the token
     $response = $api->getAccessToken($api->baseurl[$api->region]['TOKEN_ENDPOINT'], 'authorization_code', $params);
-set it
+//set it
     $api->setAccessToken($response['access_token']);
-call the user info
+//call the user info
     $res = $api->fetch('account');
 
 }
