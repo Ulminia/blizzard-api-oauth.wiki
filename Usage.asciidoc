@@ -15,15 +15,14 @@ i want to fetch my wow character from the armory i would use : $r = $client->fet
 $parameters is an array used to set info for the calls in an array such as
 [source,php]
 ----
-array('name'=>'ulminia','server'=>'zangarmarsh','fields'=>'items,stats','source'=>'wow')
+array('name'=>'ulminia','server'=>'zangarmarsh','fields'=>'items,stats')
 ----
 vars for this array are
 
 * name - mostly used for character or guild name
-* server - the name or slug of the server
+* server/realm - the name or slug of the server
 * fields - used for characters to list what character items to call
 * size - primarily used for pvp ladders
 * id - item, spell or ability id
-* source - this is *required* and is one of wow, d3 , sc, and account
 
 Refer to the usage pages for each source type for the available calls
