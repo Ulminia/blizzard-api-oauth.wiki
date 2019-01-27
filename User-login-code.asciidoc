@@ -39,6 +39,7 @@ if ($_GET['state'] == 'login2')
     $response = $api->getAccessToken($api->baseurl[$api->region]['TOKEN_ENDPOINT'], 'authorization_code', $params);
 //set it
     $api->setAccessToken($response['access_token']);
+    $api->setAccessTokenType(1);
 //call the user info
     $res = $api->fetch('account');
 
