@@ -6,7 +6,7 @@ To make basic calls for unauthenticated items can be done as so
 ----
 $r = $client->fetch($type,$parameters);
 ----
-the values for $type are listed on there own source pages "Usage Account", "Usage Diablo", "Usage Starcraft" and "Usage Warcraft" $type would be the right side column on the pages and the endpoint with the fields they require is on the left.
+the values for $type are listed on there own source page $type would be the right side column on the pages and the endpoint with the fields they require is on the left.
 
 EX:
 
