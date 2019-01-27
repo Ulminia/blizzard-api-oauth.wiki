@@ -1,0 +1,90 @@
+Warcraft (wow source) type and url list
+
+= Type and EndPoint
+[source,php]
+----
+/*	Achievement API	*/
+achievement					'/wow/achievement/'.$fields['id'].''
+
+
+/*	Auction API	*/
+auction_data				'/wow/auction/data/'.$fields['realm'].''
+
+
+/*	Boss API	*/
+boss_list					'/wow/boss/'
+boss						'/wow/boss/'.$fields['bossid'].''
+
+
+/*	Challenge Mode API	*/
+realm_leaderboard			'/wow/challenge/'.$fields['realm'].''
+region_leaderboard			'/wow/challenge/region'
+
+
+/*	Character Profile API	*/
+character					'/wow/character/'.$fields['realm'].'/'.urlencode ($fields['name']).''
+
+
+/*	Guild Profile API	*/
+guild						'/wow/guild/'.$fields['realm'].'/'.urlencode ($fields['name']).''
+
+
+/*	Item API	*/
+item						'/wow/item/'.$fields['id'].''
+item_set					'/wow/item/set/'.$fields['setid'].''
+
+
+/*	Mount API	*/
+mount_list					'/wow/mount/'
+
+
+/*	Pet API	*/
+pet_list					'/wow/pet/'
+abilities					'/wow/pet/ability/'.$fields['abilityID'].''
+species						'/wow/pet/species/'.$fields['speciesID'].''
+stats						'/wow/pet/stats/'.$fields['speciesID'].''
+
+
+/*	PVP API	*/
+leaderboards				'/wow/leaderboard/'.$fields['bracket'].''
+
+
+/*	Quest API	*/
+quest						'/wow/quest/'.$fields['questId'].''
+
+
+/*	Realm Status API	*/
+realm_status				'/wow/realm/status'
+
+
+/*	Recipe API	*/
+recipe						'/wow/recipe/'.$fields['recipeId'].''
+
+
+/*	Spell API	*/
+spell						'/wow/spell/'.$fields['spellId'].''
+
+
+/*	User API	*/
+wowprofile					'/wow/user/characters'
+account						'/oauth/userinfo'
+
+
+/*	Zone API	*/
+master_list					'/wow/zone/'
+zone						'/wow/zone/'.$fields['zoneid'].''
+
+
+/*	Data Resources	*/
+battlegroups				'/wow/data/battlegroups/'
+character_races				'/wow/data/character/races'
+character_classes			'/wow/data/character/classes'
+character_achievements		'/wow/data/character/achievements'
+guild_rewards				'/wow/data/guild/rewards'
+guild_perks					'/wow/data/guild/perks'
+guild_achievements			'/wow/data/guild/achievements'
+item_classes				'/wow/data/item/classes'
+talents						'/wow/data/talents'
+pet_types					'/wow/data/pet/types'
+
+----
