@@ -2,9 +2,7 @@ On the page where you want to use the api you have to start by including the req
 
 [source,php]
 ----
-require('Client.php');
-require('GrantType/IGrantType.php');
-require('GrantType/AuthorizationCode.php');
+require_once('Client.php');
 ----
 
 after that you need to set the required parameters of the script to function
@@ -28,7 +26,7 @@ Once this is finished you INIT the script with
 
 [source,php]
 ----
-$client = new oauthApi($client_id, $client_secret, $region, $locale, $redirect_uri);
+$client = new new Client($client_id, $client_secret, $region, $locale, $redirect_uri);
 ----
 
 $client may be any variable you want
